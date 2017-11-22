@@ -10,11 +10,11 @@ Program requirements:
 
 Data requirements:
 * Type of issue
-* * A
-* * B
-* * C
+    * A
+    * B
+    * C
 * Category of affected 
-* * A
-* * B
-* * C
+    * A
+    * B
+    * C
 * Short description of issue
