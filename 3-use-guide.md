@@ -1,4 +1,4 @@
-#install        
+# install        
 If you haven't installed QGIS, please download from the  [webside](https://www.qgis.org/en/site/forusers/download.html), then:
 1. Download the MCC Locating Tool from [our github](https://github.com/qq2012/GEO1005_2017_group2/tree/branch_15dec/LocatorTool/LocatingTool)
 2. Unzip the file to the QGIS plugins' folder (often "C:\Users\*USER_NAME]*\.qgis2\python\plugins")
