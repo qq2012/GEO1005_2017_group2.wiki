@@ -1,1 +1,1 @@
-Welcome to the GEO1005_group2 wiki!
+Welcome to the wiki-page of the MCC locator-tool.
