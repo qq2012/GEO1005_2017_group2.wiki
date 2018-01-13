@@ -5,6 +5,6 @@ This plugin is a spatial descision support system (SDSS) that aims to aid an off
 Even though this is the main aim of the plugin, it is possible to extend its usage by loading new underlying data to use this tool for other emergency responses that requires a similar type of area, e.g field hospitals, areas of relocation after an incident etc. 
 
 ### Authors
-Anna Nordlov      
+Anna Nordlöv      
 Qu Wang    
 Rob de Groot
