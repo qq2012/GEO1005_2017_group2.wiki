@@ -1,4 +1,4 @@
-<img src="https://github.com/qq2012/GEO1005_2017_group2/blob/branch_15dec/User%20guide%20images/user%20diagram.png" width="600"> 
+<img src="https://github.com/qq2012/GEO1005_2017_group2/blob/branch_15dec/User%20guide%20images/MCC.png" width="600"> 
 
 ### Welcome to the wiki-page of the MCC Locator Tool, the plugin for QGIS that provides the best locations to place a Mobile Command Center (MCC) for the Fire Department!
 
